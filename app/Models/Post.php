@@ -6,10 +6,14 @@ use Illuminate\Database\Eloquent\Model;
 
 class Post extends Model
 {
-    //Relacion Uno a Muchos (Inversa) con Categoria
+      protected $fillable = [
+        'title',
+        'image',
+        'category_id',
+    ];
     public function category()
     {
-        return $this->belongsTo('App\Models\categoria');
+        return $this->belongsTo(Category::class);
     }
     //Relacion Uno a Muchos (Inversa) con User
     public function user()
