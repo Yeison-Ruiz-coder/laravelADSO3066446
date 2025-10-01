@@ -13,8 +13,8 @@ return new class extends Migration
     {
         Schema::create('posts', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
-            $table->text('body');
+            $table->string('title');
+            $table->string('image');
             //Atributos foraneos
             $table->unsignedBigInteger('user_id')->nullable();
             $table->unsignedBigInteger('categoria_id')->nullable();
